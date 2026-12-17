@@ -90,6 +90,7 @@ const response = await fetch('https://api.openai.com/v1/chat/completions', {
 | [The Graph](https://thegraph.com/docs/en/) | Blockchain data indexing | `apiKey` | Yes | Yes | Yes |
 | [DeFi Llama](https://defillama.com/docs/api) | DeFi TVL and protocol data | No | Yes | Yes | Yes |
 | [CryptoCompare](https://min-api.cryptocompare.com/) | Crypto prices and historical data | `apiKey` | Yes | Yes | Yes |
+| [CryptoRill](https://cryptorill.com) | Crypto market data API with REST and WebSocket endpoints plus free UI components | No | Yes | Yes | Yes |
 
 ### CoinGecko Example
 ```python
