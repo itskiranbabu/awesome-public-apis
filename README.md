@@ -374,6 +374,7 @@ fetch(url)
 | [Reddit](https://www.reddit.com/dev/api/) | Social news | `OAuth` | Yes | Unknown | Reddit posts |
 | [Hacker News](https://github.com/HackerNews/API) | Tech news | No | Yes | Unknown | HN stories |
 | [Medium](https://github.com/Medium/medium-api-docs) | Publishing platform | `OAuth` | Yes | Unknown | Medium posts |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) | Live crypto news ranked by market impact (MCP & RSS) | No | Yes | Unknown | Crypto news |
 
 ### NewsAPI Example
 ```python
