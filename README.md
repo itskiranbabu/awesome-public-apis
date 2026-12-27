@@ -83,6 +83,7 @@ const response = await fetch('https://api.openai.com/v1/chat/completions', {
 | [Etherscan](https://docs.etherscan.io/) | Ethereum blockchain explorer | `apiKey` | Yes | Yes | Yes |
 | [Blockchain.com](https://www.blockchain.com/api) | Bitcoin blockchain data | No | Yes | Unknown | Yes |
 | [Binance](https://binance-docs.github.io/apidocs/) | Crypto exchange trading API | `apiKey` | Yes | Yes | Yes |
+| [Bitpont GMX Markets](https://www.bitpont.com/developers/api-reference/) | Arbitrum perpetual market snapshots with token addresses and open interest | No | Yes | Yes | No |
 | [Coinbase](https://developers.coinbase.com/api/v2) | Crypto exchange and wallet API | `OAuth` | Yes | Yes | Yes |
 | [Kraken](https://docs.kraken.com/rest/) | Crypto trading platform API | `apiKey` | Yes | Yes | Yes |
 | [Moralis](https://docs.moralis.io/) | Web3 development platform | `apiKey` | Yes | Yes | Yes |
