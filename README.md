@@ -245,6 +245,7 @@ console.log(`1 USD = ${data.conversion_rates.EUR} EUR`);
 | [Amplitude](https://www.docs.developers.amplitude.com/) | Product analytics | `apiKey` | Yes | Unknown | Event tracking |
 | [Segment](https://segment.com/docs/connections/sources/) | Customer data platform | `apiKey` | Yes | Unknown | Data integration |
 | [PostHog](https://posthog.com/docs/api) | Product analytics | `apiKey` | Yes | Yes | Open-source analytics |
+| [Leadsets](https://www.leadsets.ai/docs/mcp) | B2B people and company search, contact enrichment, and email verification | `apiKey` | Yes | Unknown | B2B data & enrichment |
 
 ---
 
