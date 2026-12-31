@@ -200,6 +200,7 @@ for book in books[:5]:
 | [Eventbrite](https://www.eventbrite.com/platform/api) | Event management | `OAuth` | Yes | Unknown | Event ticketing |
 | [Meetup](https://www.meetup.com/api/) | Group events | `OAuth` | Yes | Unknown | Social events |
 | [Ticketmaster](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Event discovery | `apiKey` | Yes | Unknown | Event search |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | Daily-updated Korean public-institution giveaway events; responses also include a separate sponsored-ad object; CC BY 4.0 | No | Yes | Yes | Event listing |
 
 ---
 
